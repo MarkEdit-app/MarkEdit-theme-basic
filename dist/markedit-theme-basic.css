@@ -50,7 +50,6 @@
     --markedit-gutter-color: #2e3440;
     --markedit-gutter-background-color: #eceff4;
     --markedit-gutter-active-color: #2e3440;
-    --markedit-gutter-active-background-color: #eceff4;
     --markedit-fold-color: rgba(46, 52, 64, 0.6);
     --markedit-fold-placeholder-background-color: transparent;
     --markedit-invisibles-color: rgba(46, 52, 64, 0.6);
@@ -238,7 +237,6 @@
     --markedit-gutter-color: #808080;
     --markedit-gutter-background-color: #292d30;
     --markedit-gutter-active-color: #dddddd;
-    --markedit-gutter-active-background-color: #b9d2ff30;
     --markedit-fold-color: rgba(221, 221, 221, 0.6);
     --markedit-fold-placeholder-background-color: transparent;
     --markedit-invisibles-color: rgba(221, 221, 221, 0.6);
